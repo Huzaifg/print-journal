@@ -5,11 +5,11 @@
     {
       "id": "purple-ring-three-layer-test",
       "number": "18",
-      "name": "Three layers stayed put.",
-      "object": "Purple Armour ring · adhesion diagnostic",
+      "name": "From three layers to a full ring.",
+      "object": "Purple Armour ring · adhesion tests and full print",
       "date": "2026-11-22",
       "category": "Modified downloaded design",
-      "description": "A short test after two purple ring failures. The original ring was cropped to three layers, preserving its thirteen separate contact areas and plate position. The owner confirmed the lines stayed on the plate; the close photo shows all sections still in place.",
+      "description": "The first check was a thin slice of the ring with all thirteen contact areas in their original positions. It held. A full ring later failed that same check. On December 24, a fresh attempt with purple in slot 3 reached all 62 layers.",
       "material": "Lilac Purple PLA Matte",
       "settings": [
         [
@@ -37,27 +37,27 @@
           "9 min 43 s · 0.28 g model + startup purge"
         ]
       ],
-      "estimateNote": "Only the original three-layer purple test is pictured. On December 24, two matching two-layer tests ran through slot 3. Green finished in about 7 min 29 s and purple in 7 min 39 s, including startup. The slicer estimated 0.21 g per sample, plus material for purging.",
+      "estimateNote": "The photo and settings show the original three-layer test. Two matching two-layer tests in slot 3 took about 7 min 29 s in green and 7 min 39 s in purple, including startup. The slicer estimated 0.21 g per test and 6.26 g for the full ring, plus purging. The full print estimate was 1 h 23 min plus the inspection pause.",
       "credit": "Derived from Print-in-Place Armour Spin Fidget Ring by Sean Liang / Starry Odyssey (seanliang00), CC BY-SA 4.0 · thingiverse.com/thing:7399195. Cropped to 0.52 mm for the first test and 0.36 mm for the matched pair. The original scale and gaps on the plate were preserved. Printed on the Bambu Lab A1.",
       "notes": [
         [
           "Quality",
-          "The photo shows the centre ring and all twelve outer sections in place. During the later comparison, the owner saw both colours sticking and the purple nozzle tip looked clear. Individual edges on those two samples still need a closer look."
+          "The photo shows the centre ring and all twelve outer sections in place. On the successful full print, all thirteen were flat at the pause and the nozzle was clear. The owner said the finished ring came out perfect."
         ],
         [
           "Learned",
-          "The full purple ring was stopped after three layers because of lifting or tangling and plastic on the nozzle. Purple can stick through the same feeder as green. The short tests leave the cause of the full-ring failure open."
+          "The earlier full print stopped after signs of lifting or tangling and plastic on the nozzle. Both colours stuck in slot 3, and the purple ring held through all 62 layers. The cause of the earlier failures in slot 4 is still open."
         ],
         [
           "Next time",
-          "Inspect the cooled nozzle and all thirteen contact areas. To check whether the feed path matters, repeat the short purple test in slot 4 with the same plate position and print settings."
+          "Keep the same file, plate position and feeder. Check all thirteen sections after three layers and feel for smooth rotation once the ring has cooled."
         ]
       ],
       "photos": [
         {
           "file": "purple-ring-three-layer-test.jpg",
           "alt": "Thin purple centre ring and twelve outer sections in a circular arrangement on the textured plate, with the separate startup priming line below.",
-          "caption": "Successful three-layer diagnostic, before the later full-ring attempt failed its inspection. This photo does not show that subsequent failure."
+          "caption": "Original three-layer test on November 22. The full ring that succeeded on December 24 is not pictured."
         }
       ]
     },
