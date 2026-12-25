@@ -37,20 +37,20 @@
           "9 min 43 s · 0.28 g model + startup purge"
         ]
       ],
-      "estimateNote": "The printer finished all three purple layers and switched off both heaters. Height comes from the model. On December 24, a separate two-layer green test finished in about 7½ minutes including startup. The slicer estimated 0.21 g for the green sample, plus material for purging. Only the short purple test is pictured.",
-      "credit": "Derived from Print-in-Place Armour Spin Fidget Ring by Sean Liang / Starry Odyssey (seanliang00), CC BY-SA 4.0 · thingiverse.com/thing:7399195. Cropped to 0.52 mm for purple and 0.36 mm for green, keeping the original scale and gaps in the plane of the plate. Printed on the Bambu Lab A1.",
+      "estimateNote": "Only the original three-layer purple test is pictured. On December 24, two matching two-layer tests ran through slot 3. Green finished in about 7 min 29 s and purple in 7 min 39 s, including startup. The slicer estimated 0.21 g per sample, plus material for purging.",
+      "credit": "Derived from Print-in-Place Armour Spin Fidget Ring by Sean Liang / Starry Odyssey (seanliang00), CC BY-SA 4.0 · thingiverse.com/thing:7399195. Cropped to 0.52 mm for the first test and 0.36 mm for the matched pair. The original scale and gaps on the plate were preserved. Printed on the Bambu Lab A1.",
       "notes": [
         [
           "Quality",
-          "The purple photo shows the centre ring and all twelve outer sections in place, with a few wisps in the gaps. The owner saw green staying on the plate during layer one. The condition of each green section remains unconfirmed."
+          "The photo shows the centre ring and all twelve outer sections in place. During the later comparison, the owner saw both colours sticking and the purple nozzle tip looked clear. Individual edges on those two samples still need a closer look."
         ],
         [
           "Learned",
-          "The short purple test held. The full ring was stopped after three layers when the owner reported lifting or tangling and plastic on the nozzle. Cropping turns the last layer into a top surface, so the short tests only tell us about early grip. The cause remains unclear."
+          "The full purple ring was stopped after three layers because of lifting or tangling and plastic on the nozzle. Purple can stick through the same feeder as green. The short tests leave the cause of the full-ring failure open."
         ],
         [
           "Next time",
-          "Check all thirteen green pieces before removal. Then try purple through the same feed slot as green, with the same two layers and plate position. Watch for a strand following the nozzle onto the first piece."
+          "Inspect the cooled nozzle and all thirteen contact areas. To check whether the feed path matters, repeat the short purple test in slot 4 with the same plate position and print settings."
         ]
       ],
       "photos": [
