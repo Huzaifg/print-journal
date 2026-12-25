@@ -1,6 +1,6 @@
 {
   "title": "Huzaifa’s Print Journal",
-  "updated": "2026-11-22",
+  "updated": "2026-12-24",
   "prints": [
     {
       "id": "purple-ring-three-layer-test",
@@ -37,20 +37,20 @@
           "9 min 43 s · 0.28 g model + startup purge"
         ]
       ],
-      "estimateNote": "Printer completion at 3/3 layers and heater shutdown were independently verified. Height is from the prepared model; time and mass are slicer estimates, not physical measurements. Startup purge uses additional filament. The photo and owner observation support early adhesion, not measured bond strength or full-ring performance. Follow-up: a full-height ring file subsequently failed its planned inspection after three completed layers; the owner reported lifting or tangling, and the job was stopped without resuming. That attempt is not pictured.",
-      "credit": "Derived from Print-in-Place Armour Spin Fidget Ring by Sean Liang / Starry Odyssey (seanliang00), CC BY-SA 4.0 · thingiverse.com/thing:7399195. Cropped above 0.52 mm for a sacrificial adhesion test; original XY scale and gaps retained. Printed on the Bambu Lab A1.",
+      "estimateNote": "The printer finished all three purple layers and switched off both heaters. Height comes from the model. On December 24, a separate two-layer green test finished in about 7½ minutes including startup. The slicer estimated 0.21 g for the green sample, plus material for purging. Only the short purple test is pictured.",
+      "credit": "Derived from Print-in-Place Armour Spin Fidget Ring by Sean Liang / Starry Odyssey (seanliang00), CC BY-SA 4.0 · thingiverse.com/thing:7399195. Cropped to 0.52 mm for purple and 0.36 mm for green, keeping the original scale and gaps in the plane of the plate. Printed on the Bambu Lab A1.",
       "notes": [
         [
           "Quality",
-          "The centre ring and all twelve outer sections are present in their intended arrangement. No obvious lifted edge, displaced section or large tangle is visible. A few fine wisps remain in the gaps. This is an incomplete test, not a functioning fidget."
+          "The purple photo shows the centre ring and all twelve outer sections in place, with a few wisps in the gaps. The owner saw green staying on the plate during layer one. The condition of each green section remains unconfirmed."
         ],
         [
           "Learned",
-          "Purple formed these early layers after owner-confirmed head cleanup and inspection. However, the subsequent full-height file failed its three-layer inspection: the owner reported lifting or tangling. The failure mechanism and timing remain unknown. Cropping makes the diagnostic’s third layer a top surface, so the two jobs are not identical tests."
+          "The short purple test held. The full ring was stopped after three layers when the owner reported lifting or tangling and plastic on the nozzle. Cropping turns the last layer into a top surface, so the short tests only tell us about early grip. The cause remains unclear."
         ],
         [
           "Next time",
-          "The full-ring attempt was stopped at the inspection pause, with heater shutdown verified. Inspect the undisturbed plate and nozzle before selecting another controlled test. Do not return to a batch until attachment and cooled joint movement are demonstrated."
+          "Check all thirteen green pieces before removal. Then try purple through the same feed slot as green, with the same two layers and plate position. Watch for a strand following the nozzle onto the first piece."
         ]
       ],
       "photos": [
