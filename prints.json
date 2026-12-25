@@ -1,6 +1,6 @@
 {
   "title": "Huzaifa’s Print Journal",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "prints": [
     {
       "id": "purple-ring-three-layer-test",
@@ -46,11 +46,11 @@
         ],
         [
           "Learned",
-          "The earlier full print stopped after signs of lifting or tangling and plastic on the nozzle. Both colours stuck in slot 3, and the purple ring held through all 62 layers. The cause of the earlier failures in slot 4 is still open."
+          "Both colours held in the short tests. Purple finished once in slot 3, but a December 25 repeat with the same file showed raised plastic by layer 2 and was stopped. The earlier lifting or tangling in slot 4 remains unexplained."
         ],
         [
           "Next time",
-          "Keep the same file, plate position and feeder. Check all thirteen sections after three layers and feel for smooth rotation once the ring has cooled."
+          "Wash the plate, then compare short purple tests at the original spot and a second location. Keep the feeder and settings the same. Check all thirteen contact areas before trying another full ring."
         ]
       ],
       "photos": [
