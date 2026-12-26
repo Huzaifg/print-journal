@@ -1,7 +1,60 @@
 {
   "title": "Huzaifa’s Print Journal",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "prints": [
+    {
+      "id": "loop-link-green-reinforced-mat",
+      "number": "19",
+      "name": "Stronger posts for the full mat.",
+      "object": "Loop Link mat · 9 × 9",
+      "date": "2026-12-26",
+      "category": "Modified designs",
+      "description": "On an earlier mat, some small posts broke while their feet stayed on the plate. This version adds material to the outside of each connector so the openings keep their original size.",
+      "material": "Green PLA Matte",
+      "settings": [
+        [
+          "Dimensions in CAD",
+          "106 × 106 × 5.2 mm"
+        ],
+        [
+          "Outer posts",
+          "1.2 mm wide, up from 0.8 mm"
+        ],
+        [
+          "Joint clearance",
+          "0.4 mm in CAD"
+        ],
+        [
+          "Layer heights",
+          "0.20 mm first, then 0.16 mm"
+        ],
+        [
+          "Nozzle / bed",
+          "220°C first, then 215°C / 65°C"
+        ],
+        [
+          "Slicer estimate",
+          "6 h 23 min · 28.78 g plus purging"
+        ]
+      ],
+      "estimateNote": "Actual print time and filament use were not measured.",
+      "credit": "Adapted from Loop Link Fidget Fabric by Sean Liang / Starry Odyssey (seanliang00) · CC BY-SA 4.0 · starryodyssey.com/design/loop-link-fidget-fabric. The revised design has broader feet and reinforced connector posts. Printed on the Bambu Lab A1.",
+      "notes": [
+        [
+          "Quality",
+          "The green mat finished all 32 layers. The owner said it came out great."
+        ],
+        [
+          "Learned",
+          "The reinforced design printed all 81 links and 144 connectors without a brim. A brim could have fused neighbouring pieces."
+        ],
+        [
+          "Next time",
+          "Repeat the same pattern in lilac. Once both mats are cool, compare how easily the centre and edges bend."
+        ]
+      ],
+      "photos": []
+    },
     {
       "id": "purple-ring-three-layer-test",
       "number": "18",
